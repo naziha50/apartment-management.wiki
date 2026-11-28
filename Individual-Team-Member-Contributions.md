@@ -27,7 +27,7 @@ The work was divided by module, following the SRS. Each member owned the require
 
 ## Sarwar Hossain
 
-- **Requirements and design:** wrote the billing and dashboard parts of the SRS, the Technology and Design Decisions report, and the SDS diagrams.
+- **Requirements:** wrote the billing and dashboard parts of the SRS.
 - **Coding:**
   - Billing (FR-09 to FR-15): monthly bill generation for every apartment, bills with several charges (add, edit, remove), full and partial payments, paid/unpaid/overdue status and filter, resident bill view, printable and downloadable receipts, and the collection and dues report.
   - Administrative dashboard (FR-27 to FR-30): building, billing and maintenance figures, overdue highlighting, recent announcements and activity, and search across residents, units, bills and requests.
