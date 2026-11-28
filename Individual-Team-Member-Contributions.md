@@ -12,7 +12,7 @@ The work was divided by module, following the SRS. Each member owned the require
 
 ## Munaiya Islam Tammi
 
-- **Requirements and design:** wrote the user and resident management and announcements parts of the SRS and the matching use cases.
+- **Requirements and design:** wrote the user and resident management and announcements parts of the SRS and the matching use cases, and wrote the first version of the Technology and Design Decisions report.
 - **Coding:** built resident management (add, edit, deactivate residents, FR-03), apartment and occupancy management (units, assigning residents as owner or tenant, occupancy history, FR-04, FR-05), and announcements (publish, edit, delete, notify every resident, read tracking, FR-23, FR-25, FR-26).
 - **Testing:** wrote the resident, apartment and announcement API tests (19 tests).
 - **Documentation:** updated the project README.
@@ -40,5 +40,6 @@ The work was divided by module, following the SRS. Each member owned the require
 ## Shared work
 
 - SRS and SDS: written together, each member covering their own modules.
+- Technology and design decisions (languages, frameworks, coding standards, documentation tool, architectural pattern): decided together as a team.
 - Final report and GitHub Wiki: prepared together.
 - Communication and planning: Discord and Trello.
